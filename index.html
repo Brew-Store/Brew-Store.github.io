@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BrewStore — iOS Sideloading could never be better</title>
+  <meta name="description" content="BrewStore is an alternative app store for iOS. Sign apps with your own certificate, browse sources, inject tweaks, and keep everything up to date.">
+  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <h1 class="site-title">BrewStore</h1>
+      <a class="github-link" href="https://github.com/Brew-Store/BrewStore" target="_blank" rel="noopener" aria-label="BrewStore source code on GitHub">
+        <svg class="github-mark" viewBox="0 0 16 16" width="28" height="28" aria-hidden="true">
+          <path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
+        </svg>
+      </a>
+    </div>
+    <p class="tagline">iOS Sideloading could never be better</p>
+  </header>
+
+  <main class="hero">
+    <div class="hero-phone">
+      <img src="iphone15.png" alt="BrewStore running on an iPhone 15" width="520" height="1080">
+    </div>
+    <div class="hero-copy">
+      <h2>Your apps, your certificate, your store.</h2>
+      <p>
+        BrewStore is an alternative app store for iPhone and iPad. Browse
+        sources, install apps, and sign them with your own certificate —
+        no Apple ID signing, no jailbreak, no computer needed after setup.
+      </p>
+      <div class="download-row">
+        <a id="download-btn" class="download-btn" href="https://github.com/Brew-Store/BrewStore/releases/latest">Download BrewStore</a>
+        <span id="version-label" class="version-label">Latest release</span>
+      </div>
+      <p class="install-note">Requires iOS 17.0 or later. Sign the IPA with your certificate, then install.</p>
+
+      <ul class="features">
+        <li><strong>Sources</strong> — BrewStore, AltStore, Scarlet, ESign, MapleSign/KravaSign and Cydia/Sileo APT repos</li>
+        <li><strong>Signing</strong> — Feather's signing system with every signing option, per app</li>
+        <li><strong>Tweaks</strong> — inject .dylib, .deb, .appex and frameworks into apps you sign</li>
+        <li><strong>Paid apps</strong> — developers can charge through their own payment page, with unlock codes</li>
+        <li><strong>JIT</strong> — enable JIT for emulators with a pairing file</li>
+        <li><strong>Self-update</strong> — BrewStore updates itself from here, straight from Settings</li>
+      </ul>
+
+      <p class="source-note">
+        BrewStore is open source (GPL-3.0).
+        <a href="https://github.com/Brew-Store/BrewStore">View the source on GitHub</a>
+      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>BrewStore is not affiliated with Apple Inc.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
